@@ -44,7 +44,7 @@ export default function Navegacion() {
               </li>
             </ul>
           </div>
-          <a className="btn btn-ghost text-xl">BELOCLINIC</a>
+          <a className="btn btn-ghost text-xl">BELLA VIDA</a>
         </div>
         <div className="navbar-center hidden md:flex">
           <ul className="menu menu-horizontal  space-x-5">

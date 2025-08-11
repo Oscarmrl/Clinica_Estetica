@@ -23,7 +23,6 @@ export default function Citas() {
     mutate("http://localhost/crud-php-citas/eliminar_cita.php", "POST", { id })
       .then((res) => {
         if (res.issuccess) {
-          alert("Cita creada correctamente");
           refetch();
         } else {
           alert("Error al eliminar cita: " + res.message);

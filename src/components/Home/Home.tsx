@@ -17,7 +17,7 @@ export default function Home() {
             ¡RESALTA TU BELLEZA!
           </h2>
           <span className="text-center text-2xl font-light">
-            BELOCLINIC - HONDURAS
+            BELLA VIDA - HONDURAS
           </span>
 
           <p className="text-lg md:text-2xl max-w-xl mx-auto px-4 md:px-11 mt-2 md:mt-8">
